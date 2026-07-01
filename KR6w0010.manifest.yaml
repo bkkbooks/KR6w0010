@@ -1,0 +1,268 @@
+canonical_identifier: bkk:krp/KR6w0010/v1
+canonical_location: https://kanripo.org/bkk/KR6w0010/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛頂尊勝陀羅尼等靈異神咒二十道
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/D/D10/D10n8814.xml
+    old_id: D10n8814
+  edition:
+    short: bkk
+editions:
+- short: 國圖
+  label: 國圖
+  source_xml_id: wit.orig
+- short: D
+assets:
+  parts:
+  - {seq: 0, filename: KR6w0010_000.yaml, hash: 'sha256:daee3e4a724ef869c37113c43b2292864a1018c5b8a054717937c5b38997f003'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6w0010_000.markers.yaml, hash: 'sha256:18f4f7088f43d63c8de749f0ca5f6d9cadcebb4f5ca043139e07fec6be452bc5'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6w0010_D_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 佛頂尊勝陀羅尼
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6w0010_D_000-mulu-2
+    span:
+    - front
+    - 1039
+    - 1039
+  label: 大灌頂光真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6w0010_D_000-mulu-3
+    span:
+    - front
+    - 1268
+    - 1268
+  label: 大佛頂首楞嚴心呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6w0010_D_000-mulu-4
+    span:
+    - front
+    - 1496
+    - 1496
+  label: 廣大寶樓閣陀羅尼根本呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6w0010_D_000-mulu-5
+    span:
+    - front
+    - 1673
+    - 1673
+  label: 心呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6w0010_D_000-mulu-6
+    span:
+    - front
+    - 1754
+    - 1754
+  label: 隨心呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6w0010_D_000-mulu-7
+    span:
+    - front
+    - 1799
+    - 1799
+  label: 七俱胝佛母準泥大明陀羅尼
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6w0010_D_000-mulu-8
+    span:
+    - front
+    - 1943
+    - 1943
+  label: 禮拜滅罪呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6w0010_D_000-mulu-9
+    span:
+    - front
+    - 2015
+    - 2015
+  label: 金剛壽命陀羅尼
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6w0010_D_000-mulu-10
+    span:
+    - front
+    - 2080
+    - 2080
+  label: 末法中一字心呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6w0010_D_000-mulu-11
+    span:
+    - front
+    - 2194
+    - 2194
+  label: 無量壽如來心真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6w0010_D_000-mulu-12
+    span:
+    - front
+    - 2239
+    - 2239
+  label: 無量壽佛󵘸往生淨土呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6w0010_D_000-mulu-13
+    span:
+    - front
+    - 2337
+    - 2337
+  label: 六字大陀羅尼
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6w0010_D_000-mulu-14
+    span:
+    - front
+    - 2397
+    - 2397
+  label: 文殊師利根本一字呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6w0010_D_000-mulu-15
+    span:
+    - front
+    - 2488
+    - 2488
+  label: 文殊五字呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6w0010_D_000-mulu-16
+    span:
+    - front
+    - 2528
+    - 2528
+  label: 普賢菩󴅽滅罪呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6w0010_D_000-mulu-17
+    span:
+    - front
+    - 2614
+    - 2614
+  label: 觀自在菩󴅽如意心呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6w0010_D_000-mulu-18
+    span:
+    - front
+    - 2695
+    - 2695
+  label: 大心呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6w0010_D_000-mulu-19
+    span:
+    - front
+    - 2709
+    - 2709
+  label: 隨心呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6w0010_D_000-mulu-20
+    span:
+    - front
+    - 2909
+    - 2909
+  label: 蓮華部心呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6w0010_D_000-mulu-21
+    span:
+    - front
+    - 3084
+    - 3084
+  label: 跋
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6w0010_D_000-mulu-22
+    span:
+    - front
+    - 3084
+    - 3084
+  label: 德求跋
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6w0010_D_000-mulu-23
+    span:
+    - front
+    - 3246
+    - 3246
+  label: 魏謙升跋
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6w0010_D_000-mulu-24
+    span:
+    - front
+    - 3438
+    - 3438
+  label: 張爾田跋
+  type: mulu
+  level: 1
+hash: sha256:d303a0bdc87761c8c7f1dd7ab6018d50b1db7ee2bd15e3adaebb88e9c6361a45
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
