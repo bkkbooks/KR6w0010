@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6w0010/v1
 canonical_location: https://kanripo.org/bkk/KR6w0010/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛頂尊勝陀羅尼等靈異神咒二十道
   source:
@@ -18,9 +18,9 @@ editions:
 - short: D
 assets:
   parts:
-  - {seq: 0, filename: KR6w0010_000.yaml, hash: 'sha256:b4291936e205f4d21d05fbbb68236b3d437f67c3dff93b711287db57ea438d63'}
+  - {seq: 0, filename: KR6w0010_000.yaml, hash: 'sha256:653f7afd53b25d1b105f59ed9e8bd01f9dfcf94ac106544c2c4e1959cafc507e'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6w0010_000.markers.yaml, hash: 'sha256:c7848ffe8fc7a7edbddf5d380fb7a4f39a1ba3c99c2bde31de3a37f767a2f436'}
+  - {seq: 0, role: markers, filename: assets/KR6w0010_000.markers.yaml, hash: 'sha256:5049ed454c83a8107706ec550c31e448f3bc84e2a42b244700510b94ac3d9550'}
 table_of_contents:
 - ref:
     seq: 0
@@ -262,4 +262,7 @@ table_of_contents:
   label: 張爾田跋
   type: mulu
   level: 1
-hash: sha256:00e0c704a8762e00099650372f19303f99b23f095515f82db7a09b6c836bf237
+hash: sha256:56e21268625a472151169202987c61232dede47f3b6bb09d76725a978a820c23
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
