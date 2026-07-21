@@ -1,7 +1,7 @@
 canonical_identifier: bkk:krp/KR6w0010/D/v1/markers/0
 seq: 0
 markers:
-  front:
+  body:
   - {type: page-break, offset: 0, content: '', id: KR6w0010_D_000-0001a, ed: D, 'n': 0001a, source_xml_id: D10.8814.0001a}
   - {type: line-break, offset: 0, content: '', id: KR6w0010_D_000-0001a01, ed: D, 'n': 0001a01}
   - {type: xml-element, offset: 7, content: '', id: KR6w0010_D_000-bkkxmlele1, name: note, role: open, attrs: {place: inline}}
@@ -998,6 +998,5 @@ markers:
   - {type: variant, offset: 3686, length: 1, content: 劬, 國圖: ''}
   - {type: punctuation, offset: 3689, content: 。, id: KR6w0010_D_000-bkkpn110}
   - {type: xml-element, offset: 3689, content: '', id: pD10p0022a0101_end, name: p, role: close, attrs: {'xml:id': pD10p0022a0101}}
-  body: []
   back: []
-hash: sha256:000296505e9e208d4f6cc2e0c406828053a5f14b1e74f15eb7d43b1e81bbc40f
+hash: sha256:1d19f56f3a61bff698479da46ed2ad8e945af9b1bcdbc83a5bee469ae3fee745

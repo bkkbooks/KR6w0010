@@ -18,15 +18,15 @@ editions:
 - short: D
 assets:
   parts:
-  - {seq: 0, filename: KR6w0010_000.yaml, hash: 'sha256:653f7afd53b25d1b105f59ed9e8bd01f9dfcf94ac106544c2c4e1959cafc507e'}
+  - {seq: 0, filename: KR6w0010_000.yaml, hash: 'sha256:c9e5cfc3a775a802a53997cdd2dc0817a4d44901ecaea11f77d418e112d03af0'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6w0010_000.markers.yaml, hash: 'sha256:5049ed454c83a8107706ec550c31e448f3bc84e2a42b244700510b94ac3d9550'}
+  - {seq: 0, role: markers, filename: assets/KR6w0010_000.markers.yaml, hash: 'sha256:68fc3a7d9872ef7d942fdfa829059a69f4a5ded0b7d950ac8d2e15a59e717e39'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6w0010_D_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 佛頂尊勝陀羅尼
@@ -36,7 +36,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0010_D_000-mulu-2
     span:
-    - front
+    - body
     - 1039
     - 1039
   label: 大灌頂光真言
@@ -46,7 +46,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0010_D_000-mulu-3
     span:
-    - front
+    - body
     - 1268
     - 1268
   label: 大佛頂首楞嚴心呪
@@ -56,7 +56,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0010_D_000-mulu-4
     span:
-    - front
+    - body
     - 1496
     - 1496
   label: 廣大寶樓閣陀羅尼根本呪
@@ -66,7 +66,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0010_D_000-mulu-5
     span:
-    - front
+    - body
     - 1673
     - 1673
   label: 心呪
@@ -76,7 +76,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0010_D_000-mulu-6
     span:
-    - front
+    - body
     - 1754
     - 1754
   label: 隨心呪
@@ -86,7 +86,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0010_D_000-mulu-7
     span:
-    - front
+    - body
     - 1799
     - 1799
   label: 七俱胝佛母準泥大明陀羅尼
@@ -96,7 +96,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0010_D_000-mulu-8
     span:
-    - front
+    - body
     - 1943
     - 1943
   label: 禮拜滅罪呪
@@ -106,7 +106,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0010_D_000-mulu-9
     span:
-    - front
+    - body
     - 2015
     - 2015
   label: 金剛壽命陀羅尼
@@ -116,7 +116,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0010_D_000-mulu-10
     span:
-    - front
+    - body
     - 2080
     - 2080
   label: 末法中一字心呪
@@ -126,7 +126,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0010_D_000-mulu-11
     span:
-    - front
+    - body
     - 2194
     - 2194
   label: 無量壽如來心真言
@@ -136,7 +136,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0010_D_000-mulu-12
     span:
-    - front
+    - body
     - 2239
     - 2239
   label: 無量壽佛󵘸往生淨土呪
@@ -146,7 +146,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0010_D_000-mulu-13
     span:
-    - front
+    - body
     - 2337
     - 2337
   label: 六字大陀羅尼
@@ -156,7 +156,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0010_D_000-mulu-14
     span:
-    - front
+    - body
     - 2397
     - 2397
   label: 文殊師利根本一字呪
@@ -166,7 +166,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0010_D_000-mulu-15
     span:
-    - front
+    - body
     - 2488
     - 2488
   label: 文殊五字呪
@@ -176,7 +176,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0010_D_000-mulu-16
     span:
-    - front
+    - body
     - 2528
     - 2528
   label: 普賢菩󴅽滅罪呪
@@ -186,7 +186,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0010_D_000-mulu-17
     span:
-    - front
+    - body
     - 2614
     - 2614
   label: 觀自在菩󴅽如意心呪
@@ -196,7 +196,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0010_D_000-mulu-18
     span:
-    - front
+    - body
     - 2695
     - 2695
   label: 大心呪
@@ -206,7 +206,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0010_D_000-mulu-19
     span:
-    - front
+    - body
     - 2709
     - 2709
   label: 隨心呪
@@ -216,7 +216,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0010_D_000-mulu-20
     span:
-    - front
+    - body
     - 2909
     - 2909
   label: 蓮華部心呪
@@ -226,7 +226,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0010_D_000-mulu-21
     span:
-    - front
+    - body
     - 3084
     - 3084
   label: 跋
@@ -236,7 +236,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0010_D_000-mulu-22
     span:
-    - front
+    - body
     - 3084
     - 3084
   label: 德求跋
@@ -246,7 +246,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0010_D_000-mulu-23
     span:
-    - front
+    - body
     - 3246
     - 3246
   label: 魏謙升跋
@@ -256,13 +256,13 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0010_D_000-mulu-24
     span:
-    - front
+    - body
     - 3438
     - 3438
   label: 張爾田跋
   type: mulu
   level: 1
-hash: sha256:56e21268625a472151169202987c61232dede47f3b6bb09d76725a978a820c23
+hash: sha256:9005fb6aa8194794abcfa22cf452ce4bf878c9d5f41c38a0e8ab82b51b6851bc
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

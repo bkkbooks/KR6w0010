@@ -1,7 +1,7 @@
 canonical_identifier: bkk:krp/KR6w0010/bkk/v1/markers/0
 seq: 0
 markers:
-  front:
+  body:
   - {type: page-break, offset: 0, content: '', id: KR6w0010_D_000-0001a, ed: D, 'n': 0001a, source_xml_id: D10.8814.0001a}
   - {type: line-break, offset: 0, content: '', id: KR6w0010_D_000-0001a01, ed: D, 'n': 0001a01}
   - {type: xml-element, offset: 7, content: '', id: KR6w0010_D_000-bkkxmlele1, name: note, role: open, attrs: {place: inline}}
@@ -1100,6 +1100,5 @@ markers:
   - {type: substitution, offset: 3688, original: 䟦, replacement: 跋, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19443}}
   - {type: punctuation, offset: 3689, content: 。, id: KR6w0010_D_000-bkkpn110}
   - {type: xml-element, offset: 3689, content: '', id: pD10p0022a0101_end, name: p, role: close, attrs: {'xml:id': pD10p0022a0101}}
-  body: []
   back: []
-hash: sha256:5049ed454c83a8107706ec550c31e448f3bc84e2a42b244700510b94ac3d9550
+hash: sha256:68fc3a7d9872ef7d942fdfa829059a69f4a5ded0b7d950ac8d2e15a59e717e39
